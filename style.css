@@ -1,0 +1,78 @@
+body {
+    font-family: sans-serif;
+    background-image: linear-gradient(to right, rgb(236, 119, 99), rgb(241, 165, 93), rgb(247, 225, 103));
+}
+body {
+    font-family: sans-serif;
+}
+
+p {
+    font-size: 20px;
+}
+
+h1 {
+    color: blueviolet;
+}
+
+h2 {
+    color: navy;
+}
+
+a {
+    color: mediumblue;
+    text-decoration: none;
+    border-bottom: 1px dotted navy;
+}
+
+.container {
+    width: 870px;
+}
+
+.description {
+    float: left;
+    width: 400px;
+}
+
+.ad {
+    float: right;
+    width: 350px;
+    margin-top: 90px;
+    padding: 30px;
+    border: 2px dotted navy;
+}
+
+.reviews {
+    width: 870px;
+    float: left;
+    margin-left: 30px;
+}
+
+.review {
+    border-left: 10px double navy;
+    width: 350px;
+    padding-left: 10px;
+}
+
+span {
+    color: firebrick;
+    border-bottom: 1px dotted firebrick;
+}
+.review-text::before{
+    content: url(/uploads/2021/03/message_0_1614945444.svg);
+    display: inline-block;
+    width:30px ;
+    height:30px ;
+}
+nav {
+    border-top: 5px solid white;
+    border-bottom: 5px solid white;
+    padding: 25px 100px 25px 95px;
+    display: flex;
+    justify-content: space-between;
+}
+.nav-link {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    display: block;
+}
